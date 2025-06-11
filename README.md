@@ -8,4 +8,4 @@ The script checks for known issues and gives a summary of the cluster state
 
 The current list of topics it goes over is depicted below::
 
-- Lorem Ipsum
+- The /etc/hosts file is not empty
