@@ -9,3 +9,12 @@ The script checks for known issues and gives a summary of the cluster state
 The current list of topics it goes over is depicted below::
 
 - The /etc/hosts file is not empty
+
+TODO:
+- tx-checksum-offload
+- net.ipv4.forward disabled
+- sysctl params
+- node health
+- core components health
+- weird cluster/pod cidr
+- conntrack insert failures
