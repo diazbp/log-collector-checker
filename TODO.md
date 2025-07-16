@@ -1,6 +1,0 @@
-- tx-checksum-offload
-- net.ipv4.forward disabled
-- sysctl params
-- node health
-- core components health
-- weird cluster/pod cidr
