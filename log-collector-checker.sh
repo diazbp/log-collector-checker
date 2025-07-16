@@ -4,7 +4,7 @@
 
 # Check if /etc/hosts file is empty 
 etc_hosts_empty(){
-  
+  echo "Check #1: /etc/hosts file empty"
   if [[ ! -s $BUNDLE/systeminfo/etchosts ]]; then
     echo "The /etc/hosts file is either empty or has not been provided"
   fi
@@ -33,5 +33,5 @@ else
   BUNDLE=$INPUT_BUNDLE
 fi
 
-
+#Function calls
 etc_hosts_empty
